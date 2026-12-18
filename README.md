@@ -34,6 +34,8 @@
 <p>
   <strong>All of my public projects are hand-coded.</strong> For group projects, this covers my own contributions. You can browse them under the <a href="https://github.com/search?q=user%3ABloodaxe90+topic%3Ahand-coded&type=repositories"><code>hand-coded</code></a> topic.
 </p>
+
+Many of them date from 2024 and early 2025, when I was learning the fundamentals and before AI coding agents were widely used.
 <p>
   Most projects on this profile were created to test and apply what I had just learned. Many were originally designed for my own use only and so I’ve since adapted them to be more accessible to others. Just keep that in mind while browsing my repositories.
 </p>
