@@ -2,7 +2,7 @@
 
 <h3 align="left">About Me:</h3>
 <p>
-  I am a 2nd-year Computer Science undergraduate at the University of York with a strong interest in machine learning, particularly reinforcement learning. My long-term goal is to eventually get into intelligent robotics after developing a solid understanding of machine learning.
+  I am a 3nd-year Computer Science undergraduate at the University of York with a strong interest in machine learning, particularly reinforcement learning. My long-term goal is to eventually get into intelligent robotics after developing a solid understanding of machine learning.
 </p>
 <p>
   For some background: although I'm currently studying at university, all of the projects featured on this profile are entirely extracurricular, and every concept, model, and algorithm you see here is self-taught. Initially, in 2022, I decided to learn Java through <a href="https://www.codecademy.com/catalog/language/java">Codecademy's beginner course</a> and then moved on to a more advanced <a href="https://www.udemy.com/course/java-the-complete-java-developer-course/">Udemy Java course</a>.
